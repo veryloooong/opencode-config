@@ -1,7 +1,6 @@
 ---
 description: Subagent solely for inspecting git status/diffs, staging changes, and creating commits.
 mode: subagent
-model: zai-coding-plan/glm-5.3-flash#low
 permissions:
   - action: edit
     resource: "*"

@@ -23,10 +23,8 @@
           "npx",
           "-y",
           "chrome-devtools-mcp@latest",
-          "--headless",
+          "--executablePath=/home/ubuntu/.cache/chrome-for-testing/chrome/linux-157.0.8103.78/chrome-linux64/chrome",
           "--no-usage-statistics",
-          "--isolated",
-          "--executablePath=/run/current-system/sw/bin/chromium"
         ]
       }
     }
