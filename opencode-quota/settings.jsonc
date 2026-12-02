@@ -20,5 +20,12 @@
       "*": "five_hour"
     },
     "detail": "one"
+  },
+  "providers": {
+    "off": [
+      "google-agy",
+      "copilot",
+      "opencode"
+    ]
   }
 }
